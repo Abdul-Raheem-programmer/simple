@@ -1,0 +1,643 @@
+ /* header section */
+ .whatsapp {
+     color: green;
+ }
+
+ .linkedin {
+     color: blue;
+ }
+
+ .instagram {
+     color: #E4405F;
+ }
+
+ .facebook {
+     color: #1877F2;
+ }
+
+ .facebook-messenger {
+     color: #1877F2;
+ }
+
+ .youtube {
+     color: #FF0000;
+ }
+
+ .icons {
+     display: inline-block;
+     font-weight: 400;
+     font-size: small;
+     list-style-type: none;
+     margin-left: 0px;
+     vertical-align: top;
+     margin-left: 20px;
+ }
+
+ .ul {
+     display: inline-block;
+     /* background-color: #FF0000; */
+     padding: 0;
+     margin-left: 10px;
+
+ }
+
+ #ORIC {
+     margin-left: 110px;
+ }
+
+ .main {
+     background-color: #E1E3EB;
+     height: 40px;
+ }
+
+ .icons:hover {
+     background-color: #E5AE32;
+
+ }
+
+ /* Navigatio section  */
+
+ .hero {
+     position: sticky;
+     z-index: 10;
+
+     background-color: white;
+     vertical-align: top;
+     top: 0px;
+ }
+
+ #hero-img {
+
+     vertical-align: middle;
+
+ }
+
+ #years-logo {
+     vertical-align: middle;
+     margin-left: 30px;
+ }
+
+ .items {
+     display: inline-block;
+     margin-left: 20px;
+     margin-right: 30px;
+     vertical-align: middle;
+     margin-top: 5px;
+     font-weight: 600;
+     transition: all 0.2s ease;
+
+
+ }
+
+ .items:not(#hero-img):not(#years-logo):hover {
+
+     border-bottom: 2px solid #E5AE32;
+     color: #E5AE32;
+ }
+
+ /* drop dowm time  */
+ .dropdown {
+     display: none;
+     width: 1300px;
+     position: absolute;
+     padding-top: 20px;
+     left: 30px;
+     background-color: white;
+ }
+
+ .hover {
+     display: inline-block;
+     font-weight: 400;
+     width: 20%;
+     vertical-align: top;
+     margin-right: 1%;
+     border-right: 2px solid gray;
+     padding-right: 3px;
+     color: black;
+
+ }
+
+ .items:hover .dropdown {
+     display: block;
+ }
+
+ .button {
+     background-color: #29377C;
+     width: 80px;
+     height: 25px;
+     cursor: pointer;
+     border: none;
+     color: white;
+     border-radius: 3px;
+ }
+
+ .box {
+     width: 300px;
+     height: 180px;
+     /* text-align: center; */
+
+     font-size: 20px;
+     font-weight: 700;
+     color: white;
+
+
+ }
+
+ .position {
+     width: 100%;
+
+     position: relative;
+     top: 50%;
+     text-align: center;
+
+     background-color: #E5AE32;
+ }
+
+ #img {
+
+     background-image: url(https://www.iub.edu.pk/uploads/images/nav/about.jpg);
+     background-size: cover;
+ }
+
+ /* adminstration section  */
+ #imgtwo {
+     background-image: url(https://www.iub.edu.pk/uploads/images/nav/vcoffice.jpg);
+     background-size: cover;
+ }
+
+ #imgthree {
+     background-image: url(https://www.iub.edu.pk/uploads/images/nav/academics.jpg);
+     background-size: cover;
+ }
+
+ #imgfour {
+     background-image: url(https://www.iub.edu.pk/uploads/images/nav/admissions.jpg);
+     background-size: cover;
+ }
+
+ #imgfive {
+     background-image: url(https://www.iub.edu.pk/uploads/images/nav/bwp.jpg);
+     background-size: cover;
+ }
+
+ #imgsix {
+     background-image: url(https://www.iub.edu.pk/uploads/images/nav/bwn.jpg);
+     background-size: cover;
+ }
+
+ #imgseven {
+     background-image: url(https://www.iub.edu.pk/uploads/images/nav/ryk.jpg);
+     background-size: cover;
+ }
+
+ #imgeight {
+     background-image: url(https://www.iub.edu.pk/uploads/images/nav/campuses.jpg);
+     background-size: cover;
+ }
+
+ #imgnine {
+     background-image: url(https://www.iub.edu.pk/uploads/images/nav/campuslife.jpg);
+     background-size: cover;
+ }
+
+ /* navigation done here  */
+ /* search bar section  */
+ .bx-input {
+     height: 50px;
+     width: 130px;
+     background-color: #E5AE32;
+     color: white;
+     border: none;
+     font-weight: bold;
+     font-size: 16px;
+     border-radius: 0px;
+     cursor: pointer;
+
+ }
+
+ .input {
+     background-color: #29377C;
+     padding: 10px 0;
+     text-align: center;
+     margin-top: 20px;
+
+ }
+
+ .placeholder {
+     width: 500px;
+     height: 49px;
+     padding-left: 15px;
+     font-size: 15px;
+     border: none;
+     border-radius: 0px;
+ }
+
+ /* vice chancellor section  */
+ .vice-chancellor {
+     
+
+     width: auto;
+     max-width: 800px;
+     min-width: 300px;
+     /* border: 2px solid red; */
+     margin-top: 50px;
+     /* margin-left: 100px; */
+     font-size: large;
+     vertical-align: top;
+     /* border: solid red; */
+     text-align: left;
+ }
+
+ .vice-pic {
+     height: 350px;
+     width: 280px;
+     max-width: 280px;
+     min-width: 200px;
+     /* border: 2px solid red; */
+     margin-top: 50px;
+     margin-left: 100px;
+     font-size: large;
+ }
+
+ .vice-chancellor,
+ .vice-pic {
+     display: inline-block;
+     vertical-align: top;
+ }
+
+ /* discover section  */
+ .box-1 {
+     display: inline-block;
+     width: 250px;
+     height: 150px;
+     /* text-align: center; */
+
+     font-size: 20px;
+     font-weight: 700;
+     color: white;
+     text-align: center;
+
+
+ }
+
+ .align-center {
+     text-align: center;
+ }
+
+ .discover {
+     display: inline-block;
+     margin-top: 40px;
+     font-family: sans-serif;
+     font-size: 35px;
+     font-weight: 700;
+     /* position: relative;
+            left: 40%; */
+     vertical-align: top;
+
+
+ }
+
+ .box-1 {
+     text-align: center;
+ }
+
+ #discover-one {
+     background-image: url(https://www.iub.edu.pk/uploads/images/nav/campuses.jpg);
+     background-size: cover;
+     margin-left: 30px;
+     vertical-align: top;
+     
+     
+
+ }
+
+ #discover-two {
+     background-image: url(https://www.iub.edu.pk/uploads/images/nav/campuses.jpg);
+     background-size: cover;
+     margin-left: 30px;
+     vertical-align: top;
+
+ }
+
+ #discover-three {
+     background-image: url(https://www.iub.edu.pk/uploads/images/nav/campuses.jpg);
+     background-size: cover;
+     margin-left: 30px;
+     vertical-align: top;
+
+ }
+
+ #discover-four {
+     background-image: url(https://www.iub.edu.pk/uploads/images/nav/campuses.jpg);
+     background-size: cover;
+     margin-left: 30px;
+     vertical-align: top;
+
+ }
+
+ /* Academic programs section  */
+
+ .academic {
+     margin-top: 100px;
+     height: 400px;
+     max-width:  100%;
+   
+     background-color: #E5E7E9;
+ }
+
+ .under {
+     display: inline-block;
+     position: relative;
+     left: 40%;
+     margin-top: 40px;
+     font-family: sans-serif;
+     font-size: 35px;
+ }
+
+ .upper-prg {
+     display: inline-block;
+     position: relative;
+     left: 200px;
+     top: 20px;
+     padding-left: 40px;
+     padding-right: 100px;
+     font-size: 18px;
+     font-weight: 600;
+     line-height: 24px;
+     border-bottom: 0.5px solid gray;
+
+
+ }
+
+ .lower-prg {
+     display: inline-block;
+     position: relative;
+     left: 200px;
+     top: 20px;
+     padding-left: 40px;
+     padding-right: 92.5px;
+     font-size: 18px;
+     font-weight: 600;
+     line-height: 24px;
+
+ }
+
+ /* section news and events  */
+ .news {
+     display: inline-block;
+     position: relative;
+     left: 40%;
+     margin-top: 80px;
+     font-family: sans-serif;
+     font-size: 35px;
+ }
+
+ .library {
+     height: 100px;
+     width: 100px;
+ }
+
+ .library-items {
+     height: 100px;
+     width: 500px;
+     margin-left: 0px;
+ }
+
+ .library,
+ .library-items {
+     display: inline-block;
+
+ }
+
+ .latest-news {
+     border-top: 0.5px solid gray;
+
+
+     width: 605px;
+     /* margin-left: 70px; */
+     margin-top: 10px;
+     float: left;
+ }
+
+ .one {
+     color: #29377C;
+     display: inline-block;
+     vertical-align: top;
+     padding-left: 30px;
+     font-weight: 500;
+     font-size: 20px;
+     margin: 0;
+ }
+
+ .two {
+     color: #203245;
+     display: inline-block;
+     vertical-align: top;
+     padding-left: 30px;
+     /* font-weight: 500; */
+     font-size: 15px;
+     margin: 0;
+
+ }
+
+ /* Events section  */
+ .event-box {
+     height: 80px;
+     width: 110px;
+     background-color: #29377C;
+     /* border: 2px solid black; */
+     border-radius: 4px;
+     margin-top: 20px;
+ }
+
+ .event-box-items {
+     height: 100px;
+     width: 500px;
+     margin-left: 0px;
+     /* border: solid rebeccapurple; */
+     margin-top: 20px;
+
+ }
+
+ .event-box,
+ .event-box-items {
+     display: inline-block;
+     vertical-align: top;
+     vertical-align: top;
+
+ }
+
+ .events {
+     border-top: 0.5px solid gray;
+
+     width: 625px;
+     margin-left: 10px;
+     margin-top: 10px;
+     vertical-align: top;
+
+     float: right;
+ }
+
+
+ .main-one {
+
+     height: 500px;
+     width: 620px;
+     max-width: 620px;
+     min-width: 300px;
+     position: relative;
+     left: 40px;
+     vertical-align: top;
+ }
+
+ .main-two {
+
+     height: 300px;
+     width: 620px;
+      max-width: 620px;
+     min-width: 300px;
+     position: relative;
+     left: 40px;
+     margin-left: 20px;
+     vertical-align: top;
+ }
+
+ .main-one,
+ .main-two {
+     display: inline-block;
+ }
+
+ #bottom {
+     border-bottom: 0.5px solid grey;
+ }
+
+ .view-button {
+     height: 30px;
+     width: 80px;
+     color: white;
+     background-color: #E5AE32;
+     margin-top: 10px;
+     cursor: pointer;
+     font-size: 17px;
+     border: none;
+ }
+
+ .end {
+     text-align: end;
+ }
+
+ .view-button:hover {
+     transition: background-color 0.4s ease 0.1s;
+     background-color: white;
+     color: black;
+ }
+
+ /* Video section  */
+
+
+ .video {
+     position: relative;
+     top: 100px;
+     height: auto;
+     width: 100%;
+     max-width: 100%;
+     min-width: 580px;
+     z-index: 2;
+ }
+
+ .flying-section {
+     position: absolute;
+     top: 150px;
+     width: 100%;
+     max-width: 100%;
+     min-width: 580px;
+     text-align: center;
+     box-sizing: border-box;
+
+ }
+
+ .flying-section h1 {
+     font-size: 40px;
+     color: white;
+     font-family: sans-serif;
+     /* height: 100px; */
+     width: 700px;
+
+
+     text-align: center;
+     position: relative;
+     left: 300px;
+ }
+
+ .flying-section span {
+     color: #E5AE32;
+ }
+
+ .margin {
+     margin: 20px 0;
+     color: white;
+     font-family: sans-serif;
+ }
+
+ .btn-1 {
+     background-color: #E5AE32;
+     color: white;
+     border: none;
+     padding: 3px;
+     border-radius: 3px;
+     font-weight: 700;
+     height: 8vh;
+     width: 20vw;
+     font-size: 15px;
+     margin-top: 50px;
+     cursor: pointer;
+ }
+
+ .btn-2 {
+     background-color: transparent;
+     color: white;
+     cursor: pointer;
+     border: 0.5px solid white;
+     padding: 3px;
+     border-radius: 3px;
+     font-weight: 700;
+     height: 8vh;
+     width: 10vw;
+     font-size: 15px;
+     margin-top: 50px;
+ }
+
+ .btn-2:hover {
+     transition: background-color 0.4s ease 0.2s;
+     background-color: white;
+     color: black;
+ }
+
+ .btn-1:hover {
+     transition: background-color 0.4s ease 0.2s;
+     background-color: white;
+     color: black;
+ }
+
+ /* Footer section  */
+
+ .Footer {
+     margin-top: 100px;
+     height: 400px;
+     width: 100%;
+     background-color: #29377C;
+     /* text-align: center; */
+
+
+ }
+
+ .The-IUB {
+     display: inline-block;
+     color: white;
+     width: 30%;
+     max-width: 30%;
+     min-width: 12%;
+     vertical-align: top;
+
+
+ }
